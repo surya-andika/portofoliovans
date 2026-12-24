@@ -21,7 +21,7 @@ export default function LanguageSwitch({
           hrefLang={code}
           lang={code}
           scroll={false}
-          aria-label={names[code]}
+          aria-label={`${code.toUpperCase()} ${names[code]}`}
           aria-current={code === locale ? "true" : undefined}
         >
           {code.toUpperCase()}

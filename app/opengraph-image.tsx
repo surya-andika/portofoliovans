@@ -36,7 +36,6 @@ export default async function OpenGraphImage() {
             & Creative Digital Enthusiast
           </div>
         </div>
-        { }
         <img
           src={`data:image/jpeg;base64,${photo}`}
           alt=""

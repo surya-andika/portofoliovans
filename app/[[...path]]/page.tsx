@@ -7,6 +7,8 @@ import { pageMetadata } from "../seo";
 import StructuredData from "../structured-data";
 
 export const dynamicParams = false;
+// Dibangun ulang tiap hari supaya tahun di footer tidak membeku saat build.
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return routes.map(({ segments }) => ({ path: [...segments] }));
